@@ -150,6 +150,10 @@ mitmweb -p 8080 --web-port 8081
 - Secure any captured traffic data appropriately
 - Consider the privacy implications of traffic analysis
 
+## Acknowledgments
+
+This project is based on the original work by [nmatt0](https://github.com/nmatt0). Original repository: https://github.com/nmatt0
+
 ## License
 
 This tool is for educational and security research purposes only. Users are responsible for ensuring compliance with applicable laws and regulations.
